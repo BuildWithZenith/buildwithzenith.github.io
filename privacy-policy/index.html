@@ -68,13 +68,13 @@
       </nav>
 
       <div class="prose">
-        <p class="effective">Effective date: December 18, 2026</p>
+        <p class="effective">Effective date: [to be set on publication]</p>
 
         <section id="controller">
           <h2>Data Controller</h2>
           <p>Zenith Tycoon is made by <strong>Markaf Márió</strong>, an individual developer based in Hungary (“I”, “we”, “us”). Zenith Studios is the studio brand used for the game. It is not a separate company.</p>
           <p>Markaf Márió is the data controller for the personal data described in this policy, except where another company decides for itself how it uses the data. You can reach us at <a href="mailto:madebyzenithstudio@gmail.com">madebyzenithstudio@gmail.com</a>.</p>
-          <p>This policy covers the iPhone and iPad version of Zenith Tycoon and the website buildwithzenith.github.io.</p>
+          <p>This policy covers the iOS (iPhone and iPad) and Android versions of Zenith Tycoon and the website buildwithzenith.github.io. The game is in development, and the Android version has not been released yet.</p>
         </section>
 
         <section id="collect">
@@ -85,12 +85,12 @@
             <table>
               <thead><tr><th scope="col">Who</th><th scope="col">What for</th><th scope="col">Information involved</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Us</th><td>Answering messages and reviewing reports</td><td>Messages you choose to send us, and the sales and advertising reports that Apple and Unity make available to us</td></tr>
-                <tr><th scope="row">Unity: LevelPlay and ironSource Ads</th><td>Rewarded ads</td><td>Device identifiers, ad activity, performance data and IP address</td></tr>
-                <tr><th scope="row">Unity: Ad Quality</th><td>Checking the ads shown in the game</td><td>Data about the ads you see, a device identifier, performance and diagnostic data</td></tr>
+                <tr><th scope="row">Us</th><td>Answering messages and reviewing reports</td><td>Messages you choose to send us, and the sales and advertising reports that Apple, Google and Unity make available to us</td></tr>
+                <tr><th scope="row">Google: AdMob</th><td>Rewarded ads</td><td>IP address and approximate location, device identifiers, ad activity and interactions, diagnostic and performance data</td></tr>
                 <tr><th scope="row">Unity: Unity IAP</th><td>Handling in-app purchases</td><td>Can include purchase records, app, session and device identifiers, and device details</td></tr>
                 <tr><th scope="row">Google: User Messaging Platform</th><td>Asking for advertising consent</td><td>Your consent choices, approximate location, performance data and how you interact with the form</td></tr>
-                <tr><th scope="row">Apple</th><td>Payments, the App Store and the tracking permission</td><td>Payment and account details held by Apple, and purchase records</td></tr>
+                <tr><th scope="row">Apple (iOS)</th><td>Payments, the App Store and the tracking permission</td><td>Payment and account details held by Apple, and purchase records</td></tr>
+                <tr><th scope="row">Google Play (Android)</th><td>Payments and the app store</td><td>Payment and account details held by Google, and purchase records</td></tr>
               </tbody>
             </table>
           </div>
@@ -103,6 +103,7 @@
           <ul>
             <li><strong>To provide the game and deliver purchases:</strong> this is necessary to give you what you asked for (Article 6(1)(b)).</li>
             <li><strong>To show and measure personalised ads:</strong> your consent (Article 6(1)(a)).</li>
+            <li><strong>To show and measure other ads:</strong> our legitimate interest in funding the game (Article 6(1)(f)), together with your consent where the law requires it for storing or reading information on your device.</li>
             <li><strong>To ask for and remember your consent choices:</strong> our legal obligations (Article 6(1)(c)).</li>
             <li><strong>To review sales and advertising reports and fix problems in the game:</strong> our legitimate interest in running the game (Article 6(1)(f)).</li>
             <li><strong>To answer your messages:</strong> our legitimate interest in replying, or our legal obligations if you are using one of your rights.</li>
@@ -112,66 +113,70 @@
 
         <section id="ads">
           <h2>Advertising and Rewarded Ads</h2>
-          <p>The game offers rewarded video ads. Watching one is optional: an ad plays only after you tap the button for it, and you receive an in-game reward when you complete it.</p>
-          <p>Ads are provided through <strong>Unity LevelPlay</strong>, which selects the ad, and <strong>ironSource Ads</strong>, the ad network currently included in the game. Both belong to the Unity group.</p>
-          <p>This software does not start until the consent and tracking steps described in the next section have ended, and then only if the consent conditions that apply to you are met. Once started, it loads an ad in the background so that one is ready when you want it. This means it can process information even if you never watch an ad.</p>
-          <p>According to Unity's documentation, this software, once started, collects:</p>
+          <p>The game offers rewarded video ads. Watching one is optional: an ad plays only after you tap the button for it, and you receive an in-game reward when you complete it. The game shows no other kind of ad.</p>
+          <p>Ads are provided through <strong>Google AdMob</strong>, using the Google Mobile Ads software in the game. AdMob is the only advertising provider in the game. The ads can come from Google and from advertisers and advertising companies that buy ad space through Google.</p>
+          <p>Ads are requested only after the consent steps described in the next section, and only when Google's consent software reports that ads may be requested. An ad is then loaded in the background so that one is ready when you want it. This means Google can process information even if you never watch an ad.</p>
+          <h3>Information Google's advertising software collects</h3>
+          <p>According to Google's documentation, this software automatically collects:</p>
           <ul>
-            <li>device identifiers, which may be used for tracking and third-party advertising;</li>
-            <li>advertising data, such as which ads were shown;</li>
-            <li>product interaction data, where advertising partners share it;</li>
-            <li>performance data about how the software runs.</li>
+            <li>your IP address, which may be used to estimate the general location of your device;</li>
+            <li>device identifiers: the advertising identifier where it is available (IDFA on iOS, the advertising ID on Android), and identifiers limited to one app or developer, such as the app set ID on Android;</li>
+            <li>interactions, such as app launches, taps and video views;</li>
+            <li>information about the ads you see;</li>
+            <li>diagnostic and performance data, such as crash logs, app launch time and energy use.</li>
           </ul>
-          <p>As with any internet connection, the companies that deliver ads also receive your IP address. Companies that bid for ad space, advertise or measure ads may receive information through the ad network.</p>
-          <p>LevelPlay also includes <strong>Unity Ad Quality</strong>, which collects data about the ads shown in the game so that unsuitable ads can be found. Its privacy information lists a device identifier, performance data and other diagnostic data, and states that these are not linked to you or used for tracking. See Unity's <a href="https://docs.unity.com/en-us/grow/ad-quality/introduction">introduction to Ad Quality</a>.</p>
-          <p>The game uses Google's software to ask for consent, but does not currently include Google's advertising software.</p>
+          <p>Google states that it uses this information for advertising, analytics and fraud prevention, and to improve its software. See Google's descriptions for <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android</a>, and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>.</p>
+          <h3>Personalised and non-personalised ads</h3>
+          <p>Which kind of ad you can receive depends on where you are, your consent choices and your device settings.</p>
+          <ul>
+            <li><strong>Personalised ads</strong> are chosen using information about you or your device, such as your interests or earlier activity.</li>
+            <li><strong>Non-personalised ads</strong> are chosen using context, such as the app you are using and your approximate location. They are not based on your past behaviour, but Google states that they still use mobile advertising identifiers, for example to limit how often you see an ad, to create combined reports and to combat fraud and abuse.</li>
+            <li><strong>Limited ads</strong> are a more restricted kind that Google may show when the choices needed for the other two are missing. Google states that they do not use personal data for personalisation, but your IP address is still used to deliver the ad, and some information may be stored on your device to detect invalid activity.</li>
+          </ul>
+          <p>Refusing personalised ads therefore does not mean that no data is processed. It also does not always mean that an ad will be available.</p>
         </section>
 
         <section id="consent">
           <h2>Consent Management and ATT</h2>
-          <p>The consent form and Apple's tracking prompt are separate. Allowing one does not allow the other. You can play the game whatever you choose, but rewarded ads and their in-game rewards may not be available without consent.</p>
+          <p>You can play the game whatever you choose, but rewarded ads and their in-game rewards may not always be available.</p>
           <h3>Advertising consent (Google UMP)</h3>
-          <p>Google's <strong>User Messaging Platform (UMP)</strong> manages consent to the use of your data for advertising. Each time the game starts, UMP contacts Google to check whether you need to be asked. This depends, among other things, on where you are, so not every player sees a form. The form sets out the purposes and companies that your choices cover.</p>
-          <p>Your choices are stored on your device. Unity states that LevelPlay receives choices made in UMP automatically. The game does not replace them with a consent setting of its own. It only reads them, to decide whether the advertising software may start.</p>
-          <p><strong>Where the GDPR applies,</strong> the advertising software starts only if your stored choices allow all of these:</p>
+          <p>Google's <strong>User Messaging Platform (UMP)</strong> manages your choices about the use of your data for advertising. Each time the game starts, UMP contacts Google to check whether you need to be asked. This depends, among other things, on where you are, so not every player sees a form, and not every ad request needs consent. The form sets out the purposes and companies that your choices cover.</p>
+          <p>Your choices are stored on your device. Google's advertising software reads them there and uses them to decide which kind of ad, if any, can be shown. The game does not replace them with a consent setting of its own.</p>
           <ul>
-            <li>storing and accessing information on your device;</li>
-            <li>basic ads, ad measurement, audience research and improving services (by your consent, or on the basis of legitimate interests if the form offers this and you have not objected);</li>
-            <li>personalised ads;</li>
-            <li>the use of your data by ironSource.</li>
+            <li><strong>In the European Economic Area, the United Kingdom and Switzerland,</strong> the form asks for your choices where they are required. Depending on them, Google may show personalised, non-personalised or limited ads, or no ad.</li>
+            <li><strong>Where UMP reports that consent is not required,</strong> ads can be requested without a form. They may be personalised, depending on your device settings and the law that applies to you.</li>
+            <li><strong>If UMP cannot be reached,</strong> the status from an earlier session is used, if there is one. Otherwise no ads are requested until UMP has answered.</li>
           </ul>
-          <p>If any of these is missing, the game does not start the advertising software, and rewarded ads are not available. This includes refusing only personalised ads.</p>
-          <p><strong>Where UMP reports that consent is not required,</strong> the advertising software can start without a form.</p>
-          <p><strong>If UMP cannot be reached,</strong> the game uses a choice you made earlier, if one is stored. Otherwise the advertising software does not start until UMP answers and the conditions above are met.</p>
-          <p><strong>To change your choices or withdraw consent,</strong> open Settings in the game and tap “Privacy choices” next to the version number at the bottom. The link appears when UMP reports that these options must be available to you.</p>
-          <p>If your new choices no longer meet the conditions, the game stops requesting and showing new ads until you give the necessary consent again. Advertising software that is already running is not shut down until you close the game. We cannot confirm that all of its own processing stops immediately. The next time you start the game, the advertising software does not start unless the conditions are met. Withdrawing consent does not affect processing that took place before.</p>
-          <p>Unity also states that the ironSource network relies on its legitimate interests, rather than consent, for contextual ads, fraud prevention and sharing device identifiers with companies that measure ads. See Unity's <a href="https://docs.unity.com/en-us/grow/levelplay/platform/legal-resources/ironsource-gdpr-compliance">information about ironSource and the GDPR</a>.</p>
-          <h3>App Tracking Transparency (Apple)</h3>
-          <p>After the consent step, the game shows Apple's App Tracking Transparency (ATT) prompt if you have not already answered it and your device allows apps to ask. It asks whether the game may track your activity across other companies' apps and websites.</p>
-          <p>If you choose “Ask App Not to Track”, iOS does not give the game or its advertising software access to your device's advertising identifier (IDFA). This choice does not decide whether rewarded ads are available, but the ads may be less relevant to you.</p>
+          <p><strong>To change your choices or withdraw consent,</strong> open Settings in the game and tap “Privacy Choices”. The button appears when UMP reports that these options must be available to you.</p>
+          <p>Your new choices apply to later ad requests. An ad that was already loaded may have been requested under your earlier choices. Withdrawing consent does not affect processing that took place before, and it does not by itself delete information that Google already holds.</p>
+          <h3>App Tracking Transparency (iPhone and iPad)</h3>
+          <p>Apple's App Tracking Transparency (ATT) prompt is separate from the consent form. Allowing one does not allow the other. After the consent step, the game shows the ATT prompt if you have not already answered it and your device allows apps to ask. It asks whether the game may track your activity across other companies' apps and websites.</p>
+          <p>If you choose “Ask App Not to Track”, iOS does not give the game or its advertising software access to your device's advertising identifier (IDFA). You can still be shown ads, but they may be less relevant to you. Other information described above can still be processed.</p>
           <p>You can change this at any time in the iOS Settings app, under Privacy &amp; Security, then Tracking.</p>
+          <h3>Advertising ID (Android)</h3>
+          <p>You can reset or delete your advertising ID in the Android settings, in the ads section of the Privacy or Google settings. The names can differ between devices. After you delete it, apps that ask for the advertising ID receive only zeros. Other information described above can still be processed.</p>
         </section>
 
         <section id="purchases">
           <h2>In-App Purchases</h2>
-          <p>The game sells optional items for real money: premium packs and virtual currency. Apple processes every payment. We never receive your card number or other payment details.</p>
-          <p>The game connects to the App Store when it starts, to load the items on sale and find purchases that still have to be delivered. Apple gives the game a transaction record for each purchase. The game checks that record on your device, delivers the item and stores the transaction number in your save file. Apple also provides us with sales reports. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple's App Store privacy information</a>.</p>
+          <p>The game sells optional items for real money: premium packs and virtual currency. Payments are processed by Apple on iOS and by Google on Android. We never receive your card number or other payment details.</p>
+          <p>The game connects to the App Store or Google Play when it starts, to load the items on sale and find purchases that still have to be delivered. The store gives the game a transaction record for each purchase. The game uses that record to deliver the item and stores the transaction number in your save file. App Store records are also checked on your device. Apple and Google provide us with sales reports. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple's App Store privacy information</a> and the <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
           <h3>Unity IAP</h3>
-          <p>The game uses Unity's in-app purchasing software to communicate with the App Store. When you start, complete or fail a purchase, this software prepares a record for Unity. The record can include:</p>
+          <p>The game uses Unity's in-app purchasing software to communicate with the App Store and Google Play. When you start, complete or fail a purchase, this software prepares a record for Unity. The record can include:</p>
           <ul>
-            <li>the product, its price and currency, the transaction number, the App Store receipt and signed transaction record, and the reason if a purchase failed;</li>
-            <li>identifiers for the app installation and session, and Apple's identifier for vendors (IDFV);</li>
-            <li>device details: model, iOS version, language and region settings, storage size and the time the device was last started;</li>
+            <li>the product, its price and currency, the transaction number, the store's receipt or signed transaction record, and the reason if a purchase failed;</li>
+            <li>identifiers for the app installation and session, and, on iOS, Apple's identifier for vendors (IDFV);</li>
+            <li>device details: model, operating system version, language and region settings, storage size and the time the device was last started;</li>
             <li>the game version and the time it was installed.</li>
           </ul>
-          <p>This is separate from advertising. It does not depend on your choices in the advertising consent form or Apple's tracking prompt. The game does not give Unity IAP permission to collect your advertising identifier.</p>
+          <p>This is separate from advertising. It does not depend on your choices in the advertising consent form, Apple's tracking prompt or the Android advertising ID settings. The game does not give Unity IAP permission to collect your advertising identifier.</p>
           <h3>What Unity says about this data</h3>
           <p>The following comes from Unity's documentation. We have not independently confirmed which records Unity receives and stores.</p>
           <ul>
             <li>Unity uses purchase data to run the purchasing service, for example to avoid processing a purchase twice, and to provide revenue reports to developers.</li>
             <li>It also uses transaction data for its own purposes, such as financial reporting, legal obligations and fraud prevention.</li>
             <li>It may work out your approximate location (country) from your IP address.</li>
-            <li>The Unity component that sends these records also collects data it needs to operate: when the app starts and stops, device and iOS details, and identifiers.</li>
+            <li>The Unity component that sends these records also collects data it needs to operate: when the app starts and stops, device and operating system details, and identifiers.</li>
           </ul>
           <p>See Unity's <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">privacy information for Unity IAP</a>.</p>
           <h3>Virtual currency and the in-game Market</h3>
@@ -186,9 +191,9 @@
             <li>game statistics, such as play time;</li>
             <li>your sound and graphics settings;</li>
             <li>the time you last played and other clock readings, including an identifier for the device's current start-up session, which are used to calculate offline earnings and detect clock changes;</li>
-            <li>the packs you own and the App Store transaction numbers of delivered purchases, so that nothing is delivered twice.</li>
+            <li>the packs you own and the store transaction numbers of delivered purchases, so that nothing is delivered twice.</li>
           </ul>
-          <p>We do not receive these files. If you back up your device, for example with iCloud, the backup may include them. That backup is controlled by you and Apple.</p>
+          <p>We do not receive these files. If you back up your device, for example with iCloud or your Google account, the backup may include them. That backup is controlled by you and the company that provides it.</p>
           <p>Your advertising consent choices are also stored on your device. The advertising, consent and purchasing software can keep its own data there too, such as identifiers and settings.</p>
         </section>
 
@@ -196,13 +201,13 @@
           <h2>Third-Party Services</h2>
           <p>These companies provide software or services used by the game or this website. Their own policies explain how they handle information:</p>
           <ul>
-            <li><strong>Unity</strong> (LevelPlay, ironSource Ads, Ad Quality and Unity IAP): <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Game Player and App User Privacy Policy</a> and <a href="https://docs.unity.com/en-us/grow/is-ads/legal-resources/apple-privacy-questionnaire">description of the data its advertising software collects</a></li>
-            <li><strong>Google</strong> (User Messaging Platform, and Gmail for our email): <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
+            <li><strong>Unity</strong> (Unity IAP): <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Game Player and App User Privacy Policy</a></li>
+            <li><strong>Google</strong> (AdMob, User Messaging Platform, Google Play and its payments, and Gmail for our email): <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a></li>
             <li><strong>Apple</strong> (App Store, payments and App Tracking Transparency): <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a></li>
             <li><strong>GitHub</strong> (hosting for this website): <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a></li>
           </ul>
           <h3>Unity diagnostics</h3>
-          <p>The Unity engine has an optional diagnostics feature for collecting crash and error reports. It is turned off in the settings for the released version of the game. Unity IAP uses part of the same Unity component, so this does not stop the purchase-related data described above. Apple may separately give us crash reports from players who have chosen to share them with app developers in their iOS settings.</p>
+          <p>The Unity engine has an optional diagnostics feature for collecting crash and error reports. It is turned off in the settings for the iOS release of the game. Unity IAP uses part of the same Unity component, so this does not stop the purchase-related data described above. Apple and Google may separately give us crash reports, depending on what players have chosen to share in their device settings.</p>
           <h3>This website</h3>
           <p>This website sets no cookies and uses no analytics or advertising. GitHub logs the IP addresses of visitors for security purposes.</p>
         </section>
@@ -211,7 +216,7 @@
           <h2>Data Sharing</h2>
           <p>Information is shared in these situations:</p>
           <ul>
-            <li><strong>Through the software in the game:</strong> Unity, Google and Apple receive information directly from your device, as described above. Unity's advertising partners may receive some of it through the ad network.</li>
+            <li><strong>Through the software in the game:</strong> Unity, Google and Apple receive information directly from your device, as described above. Advertisers and advertising companies that work with Google may receive some of it when ads are requested, shown or measured. The consent form, where it is shown, lists the companies.</li>
             <li><strong>When you write to us:</strong> your message is handled by Gmail, Google's email service.</li>
             <li><strong>When the law requires it:</strong> we may disclose information we hold to authorities or courts.</li>
           </ul>
@@ -225,8 +230,10 @@
             <li><strong>Consent choices</strong> are stored on your device. You may be asked again, for example when the list of partners changes.</li>
             <li><strong>Messages you send us</strong> are kept for as long as needed to deal with your request, and longer only where the law requires it or we need them for a legal claim.</li>
             <li><strong>Purchase records at Unity:</strong> Unity states that it keeps transaction data for as long as it is needed to run the purchasing service, and service logs for 30 days.</li>
-            <li><strong>Other information held by Unity, Google, Apple and GitHub,</strong> including advertising data, is kept as described in their policies.</li>
+            <li><strong>Advertising data at Google:</strong> Google states that it anonymises advertising data in its server logs by removing part of the IP address after 9 months and cookie information after 18 months. See <a href="https://policies.google.com/technologies/retention">how Google retains data</a>.</li>
+            <li><strong>Other information held by Unity, Google, Apple and GitHub</strong> is kept as described in their policies.</li>
           </ul>
+          <p>Deleting the game removes its saved data from your device. It does not delete information that these companies already hold.</p>
         </section>
 
         <section id="rights">
@@ -242,15 +249,15 @@
             <li>complain to a data protection authority.</li>
           </ul>
           <p>Some of these rights apply only in certain situations. To use them, write to <a href="mailto:madebyzenithstudio@gmail.com">madebyzenithstudio@gmail.com</a>. We will reply within one month, unless the law allows us more time. This includes requests about purchase records that Unity processes on our behalf, which we will pass on to Unity.</p>
-          <p>The game has no accounts, so we may ask for details that help us find the right records, and we may not always be able to link a record to you. For information that another company uses for its own purposes, contact that company through its policy, linked under <a href="#third-parties">Third-Party Services</a>.</p>
+          <p>The game has no accounts, so we may ask for details that help us find the right records, and we may not always be able to link a record to you. We do not hold the advertising data that Google collects from your device. For information that another company uses for its own purposes, contact that company through its policy, linked under <a href="#third-parties">Third-Party Services</a>.</p>
           <p>You can complain to the authority in the country where you live or work. In Hungary this is the <a href="https://www.naih.hu/">National Authority for Data Protection and Freedom of Information (NAIH)</a>.</p>
-          <p>You also have direct control on your device: you can change your advertising consent where the option is shown, turn off tracking in the iOS settings, or delete the game to remove its saved data.</p>
+          <p>You also have direct control on your device: you can change your advertising consent where the option is shown, turn off tracking in the iOS settings, reset or delete the advertising ID in the Android settings, or delete the game to remove its saved data.</p>
           <p>Outside the European Economic Area you may have similar rights under your local law, such as the right to opt out of the sale or sharing of your data or of targeted advertising. Write to us to use them.</p>
         </section>
 
         <section id="children">
           <h2>Children's Privacy</h2>
-          <p>Zenith Tycoon is made for a general audience. It is not directed specifically at children. Its planned App Store age rating is 9+, which is not yet final.</p>
+          <p>Zenith Tycoon is made for a general audience. It is not directed specifically at children. Age rating: [to be confirmed for the App Store and Google Play].</p>
           <p>The game does not ask for your age, so neither we nor the game can tell whether a player is a child. If you are below the age at which you can consent to the use of your data in your country, ask a parent or guardian before you play or make choices in the consent form.</p>
           <p>If you are a parent or guardian and believe we hold personal information about your child, contact us and we will look into it and delete what we are able to.</p>
         </section>
@@ -263,8 +270,8 @@
 
         <section id="security">
           <h2>Security</h2>
-          <p>We limit the risk by holding little information ourselves: the game has no accounts or passwords, your progress is not sent to us, and Apple handles all payment details.</p>
-          <p>Your save files are kept in the game's own storage area on your device and rely on the protection iOS provides. The game does not add its own encryption to them. Using a passcode and keeping iOS up to date helps protect them.</p>
+          <p>We limit the risk by holding little information ourselves: the game has no accounts or passwords, your progress is not sent to us, and Apple or Google handles all payment details.</p>
+          <p>Your save files are kept in the game's own storage area on your device and rely on the protection iOS or Android provides. The game does not add its own encryption to them. Using a screen lock and keeping your device up to date helps protect them.</p>
           <p>No method of storing or sending information is completely secure, so we cannot guarantee absolute security.</p>
         </section>
 

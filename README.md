@@ -1,2 +1,2 @@
-# buildwithzenith.github.io
+# zenithstudioshq.github.io
 Official website of Zenith Studios

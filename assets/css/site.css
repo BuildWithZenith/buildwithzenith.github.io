@@ -6,6 +6,12 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Lilita One";
+  src: url("../fonts/lilita-one.woff2") format("woff2");
+  font-display: swap;
+}
+
 :root {
   --ground: #050c08;
   --surface: #0a1510;
@@ -63,18 +69,25 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .more { font-weight: 600; text-decoration-color: var(--lime); transition: color .2s; }
 .more:hover { color: var(--lime); }
 
-/* Hero */
+/* Hero: two slanted windows, cut at the angle of the Z in the logo */
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
 .hero .wrap { position: relative; z-index: 1; min-height: min(46rem, calc(100vh - 4.75rem)); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-block: 4rem; }
-.hero-logo { width: 7rem; height: 7rem; margin-bottom: 2rem; }
-.hero h1 { font-size: clamp(2rem, 4.1vw, 4rem); }
+.hero h1 { font-size: clamp(2rem, 4.3vw, 4.4rem); }
 .hero h1 span { display: block; white-space: nowrap; }
-.hero p { max-width: 27rem; margin: 1.6rem 0 2.3rem; color: var(--body); font-size: 1.14rem; }
+.hero p { max-width: 28rem; margin: 1.7rem 0 2.4rem; color: var(--body); font-size: 1.14rem; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem 1.9rem; }
-.worlds { position: absolute; inset: 0 0 0 auto; width: 54%; height: 100%; }
-.worlds g { animation: rise 1s var(--ease) backwards; }
-.worlds g:nth-of-type(2) { animation-delay: .12s; }
-.worlds g:nth-of-type(3) { animation-delay: .24s; }
+.worlds { position: absolute; inset: 0 0 0 auto; width: min(58%, 50% + 8rem); container-type: size; }
+.world { --h: 100cqh; --cut: calc(var(--h) * .447); position: absolute; bottom: 0; height: var(--h); overflow: hidden; clip-path: polygon(var(--cut) 0, 100% 0, calc(100% - var(--cut)) 100%, 0 100%); animation: rise 1s var(--ease) backwards; }
+.world:first-child { --h: 80cqh; left: 0; width: calc(43cqw + var(--cut)); }
+.world:last-child { left: calc(43cqw + 1.4rem); width: calc(57cqw + var(--cut)); animation-delay: .14s; }
+.world img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--ease); }
+.world:last-child img { width: calc(100% - var(--cut)); object-position: 0 50%; }
+.world:hover img { transform: scale(1.045); }
+.world::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgb(5 12 8 / .82)); }
+.world span { position: absolute; z-index: 1; left: 2.6rem; bottom: 1.5rem; font-stretch: 125%; font-weight: 650; font-size: 1.1rem; }
+.world span::after { content: ""; display: block; width: 100%; height: 2px; margin-top: .3rem; background: var(--lime); transform: scaleX(0); transform-origin: 0; transition: transform .35s var(--ease); }
+.world:hover span::after, .world:focus-visible span::after { transform: none; }
+.world:focus-visible { outline: 0; }
 @keyframes rise { from { opacity: 0; transform: translate(-42px, 94px); } }
 
 /* Games: one <article class="game"> per game */
@@ -83,19 +96,24 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .game .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2.5rem, 6vw, 6rem); align-items: center; }
 .game-head { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.7rem; }
 .game-head img { width: 4.25rem; height: 4.25rem; border-radius: 1rem; }
-.game h2 { font-size: clamp(1.7rem, 3vw, 2.7rem); }
+.game :is(h1, h2) { font-size: clamp(1.7rem, 3vw, 2.7rem); }
 .status { color: var(--lime); font-weight: 600; }
 .status::before { content: ""; display: inline-block; width: .95rem; height: .55rem; margin-right: .6rem; background: currentColor; clip-path: polygon(40% 0, 100% 0, 60% 100%, 0 100%); }
 .game-text > p { color: var(--body); margin-bottom: 1.15rem; max-width: 34rem; }
 .game-text > .status { color: var(--lime); margin-bottom: 1.5rem; }
 .game-text > .lead { color: var(--text); font-size: 1.22rem; line-height: 1.5; }
 .game-text > .more { display: inline-block; margin-top: .7rem; }
+.game-text > .facts + .more { margin-top: 1.7rem; }
+.game.first { padding-top: clamp(3rem, 7vw, 6rem); }
+.game.first .wrap { align-items: start; }
+.cut { display: block; overflow: hidden; clip-path: polygon(15% 0, 100% 0, 85% 100%, 0 100%); }
+.cut img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .9s var(--ease); }
+.cut:hover img { transform: scale(1.03); }
 
 .page-head h1 { font-size: clamp(2.1rem, 5vw, 3.9rem); }
 .page-head p { margin-top: 1.2rem; max-width: 36rem; color: var(--body); font-size: 1.14rem; }
 .page-head.wrap { padding-top: clamp(3.5rem, 8vw, 6.5rem); }
 .page-head + .game { padding-top: clamp(3rem, 6vw, 5rem); }
-.page-head + .game .wrap { align-items: start; }
 
 .facts { margin-top: 2rem; border-top: 1px solid var(--line); }
 .facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--line); }
@@ -107,6 +125,73 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .shots .pair img { aspect-ratio: 1; }
 .shots .pair .whole { object-fit: contain; background: var(--surface); padding: 5%; }
 .shots figcaption { margin-top: .6rem; color: var(--muted); font-size: .94rem; }
+
+/* The link to the other game at the end of a game's page */
+.next { display: block; border-top: 1px solid var(--line); background: var(--ground); text-decoration: none; transition: background-color .2s; }
+.next:hover { background: var(--surface); }
+.next:focus-visible { outline-offset: -4px; }
+.next .wrap { display: flex; align-items: center; gap: 1.3rem; padding-block: 2.5rem; font-stretch: 125%; font-weight: 700; font-size: clamp(1.35rem, 2.4vw, 2rem); letter-spacing: -.02em; line-height: 1.2; }
+.next img { width: 4.25rem; height: 4.25rem; border-radius: 1rem; }
+.next small { display: block; margin-bottom: .25rem; color: var(--muted); font-size: .95rem; font-stretch: 100%; font-weight: 400; letter-spacing: 0; }
+
+/* Pawville: the colours, the ledge and the lettering of the game and its icon */
+.paw, .paw-hero, .paw-ledge {
+  --cream: #fdf1dc;
+  --bark: #3a1b10;
+  --teal-ink: #05343a;
+  --round: "Lilita One", "Archivo", system-ui, sans-serif;
+}
+.paw { background: var(--cream); color: var(--bark); --lime: #c93f17; --body: #5b3828; --muted: #7d5b49; --line: #ecd9bb; }
+.paw h2, .paw h3, .paw-name { font-family: var(--round); font-weight: 400; font-stretch: 100%; letter-spacing: 0; }
+.paw h2 { font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.05; }
+.paw section { padding-block: var(--section); }
+
+.paw-hero { --p: clamp(17rem, 40vw, 36rem); --ledge: calc(var(--p) * .0833); position: relative; overflow: hidden; color: var(--teal-ink); background: radial-gradient(circle at 72% 56%, #5ce6dc, #25c6c4 48%, #0fa3aa); }
+.paw-hero::before { content: ""; position: absolute; inset: 0; background: repeating-conic-gradient(from 4deg at 72% 56%, rgb(255 255 255 / .11) 0 12.857deg, transparent 0 25.714deg); }
+.paw-hero::after { content: ""; position: absolute; inset: auto 0 0; height: var(--ledge); background: var(--cream); }
+.paw-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) var(--p); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-top: clamp(2.5rem, 4vw, 4rem); }
+.panda { width: 100%; align-self: end; transform-origin: 50% 91.84%; animation: peek .9s cubic-bezier(.3, 1.5, .5, 1) backwards; }
+@keyframes peek { from { transform: scale(.88); } }
+.paw-text { padding-bottom: calc(var(--ledge) + 1.5rem); }
+.paw-name { font-size: clamp(3.6rem, 9vw, 8rem); line-height: 1; color: #fff; -webkit-text-stroke: .1em var(--bark); paint-order: stroke fill; margin-left: .04em; }
+.paw-text .status { margin: 1.3rem 0 1rem; color: var(--teal-ink); }
+.paw-text .lead { font-family: var(--round); font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.2; margin-bottom: .8rem; }
+.paw-text p:not([class]) { max-width: 31rem; font-size: 1.12rem; font-weight: 500; }
+.paw-button { display: inline-block; margin-top: 1.7rem; padding: .85rem 1.7rem; border-radius: 1.1rem; background: var(--bark); color: #fff; font-family: var(--round); font-size: 1.15rem; text-decoration: none; box-shadow: 0 .3rem 0 #1d0b05; transition: transform .15s, box-shadow .15s; }
+.paw-button:hover { transform: translateY(.15rem); box-shadow: 0 .15rem 0 #1d0b05; }
+.paw-button:focus-visible { outline-color: var(--bark); }
+
+.paw-ledge, .paw-start { position: relative; margin-top: -1px; background: var(--cream); }
+.paw-ledge { padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(2rem, 4vw, 3.25rem); }
+.faces { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: .6rem; }
+.faces img { width: 100%; }
+
+.paw-start.paw-start { padding-top: clamp(3rem, 6vw, 5.5rem); }
+.paw-intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.5rem clamp(2.5rem, 6vw, 6rem); margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.paw-intro p { font-size: 1.2rem; color: var(--body); max-width: 40rem; }
+.paw-intro .facts { max-width: 40rem; }
+.paw figure { margin: 0; }
+.paw figure img { width: 100%; border-radius: 1.75rem; }
+.paw figcaption { margin-top: .8rem; color: var(--muted); font-size: .94rem; }
+
+.paw .paw-care { padding-top: 0; }
+.phones { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); list-style: none; padding: 0; margin-top: clamp(2rem, 4vw, 3.5rem); }
+.phone { width: 100%; border-radius: 1.9rem; border: .45rem solid #fff; box-shadow: 0 1.1rem 2.4rem rgb(58 27 16 / .16); }
+.paw h3 { margin-top: 1.4rem; font-size: 1.6rem; }
+.phones p { margin-top: .3rem; color: var(--body); }
+.paw-care .phones { max-width: 66rem; margin-inline: auto; }
+.paw-care h2 { text-align: center; }
+
+.paw-animals { background: #c9ead8; }
+.paw-animals p { margin-top: 1rem; max-width: 40rem; font-size: 1.14rem; color: var(--bark); }
+.roster { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 2.2rem 1.4rem; list-style: none; padding: 0; margin-top: clamp(2rem, 4vw, 3.25rem); text-align: center; font-weight: 600; font-size: .95rem; line-height: 1.3; }
+.roster img { width: 100%; max-width: 8.5rem; margin: 0 auto .7rem; border: .28rem solid #fff; border-radius: 50%; transition: transform .35s cubic-bezier(.3, 1.7, .5, 1); }
+.roster li:hover img { transform: translateY(-.35rem) rotate(-4deg); }
+
+.paw-play { background: #56409f; color: #fff; --body: #e6def9; }
+.paw-play .phones { gap: clamp(1.25rem, 3vw, 2.75rem); }
+.paw-play .phone { border-color: rgb(255 255 255 / .92); box-shadow: none; }
+.paw-play h3 { font-size: 1.35rem; }
 
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 6vw, 6rem); padding-block: clamp(3.5rem, 8vw, 6.5rem) var(--section); align-items: center; }
@@ -157,9 +242,14 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 
 @media (max-width: 60rem) {
   .hero .wrap { min-height: 0; padding-block: 3rem 2.5rem; }
-  .hero-logo { width: 5.25rem; height: 5.25rem; margin-bottom: 1.6rem; }
   .hero h1 { font-size: clamp(1.75rem, 7.6vw, 3.6rem); }
-  .worlds { position: static; width: 100%; height: clamp(17rem, 62vw, 32rem); }
+  .worlds { position: relative; width: 100%; height: clamp(17rem, 62vw, 32rem); }
+  .world:first-child { --h: 86cqh; width: calc(38cqw + var(--cut)); }
+  .world:last-child { left: calc(38cqw + .8rem); width: calc(62cqw + var(--cut)); }
+  .world span { left: 1.5rem; bottom: 1rem; font-size: 1rem; }
+  .faces { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+  .roster { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .paw-intro { grid-template-columns: minmax(0, 1fr); }
   .game .wrap, .contact, .policy { grid-template-columns: minmax(0, 1fr); }
   .contact > img { display: none; }
   .toc { position: static; max-height: none; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
@@ -187,6 +277,18 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .table tr { display: block; padding: .9rem 0; border-bottom: 1px solid var(--line); }
   .table th, .table td { display: block; padding: .15rem 0; border: 0; }
   .site-footer .wrap { flex-direction: column; align-items: flex-start; }
+  .paw-hero { --p: min(25rem, 100vw - 2 * var(--gutter)); background: radial-gradient(circle at 50% 74%, #5ce6dc, #25c6c4 48%, #0fa3aa); }
+  .paw-hero::before { background: repeating-conic-gradient(from 4deg at 50% 74%, rgb(255 255 255 / .11) 0 12.857deg, transparent 0 25.714deg); }
+  .paw-hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .paw-text { padding-bottom: 0; }
+  .panda { width: var(--p); justify-self: center; }
+  .paw figure img { aspect-ratio: 1; object-fit: cover; border-radius: 1.25rem; }
+  .phones { grid-auto-columns: min(66vw, 17rem); gap: 1.1rem; margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); }
+  .paw .paw-care .phones { margin-inline: calc(-1 * var(--gutter)); }
+  .phones li { scroll-snap-align: start; }
+  .paw-care h2 { text-align: left; }
+  .phone { border-radius: 1.5rem; border-width: .35rem; box-shadow: 0 .5rem 1.2rem rgb(58 27 16 / .14); }
+  .roster { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 1rem; }
 }
 
 @media (max-width: 30rem) {

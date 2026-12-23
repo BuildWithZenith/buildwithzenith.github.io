@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zenith Studios | Independent game studio</title>
-  <meta name="description" content="Zenith Studios is an independent game studio making Zenith Tycoon, a mobile idle tycoon game about cryptocurrency mining.">
+  <meta name="description" content="Zenith Studios is an independent game studio making two mobile games: Zenith Tycoon, an idle tycoon game, and Pawville, a game about caring for animals.">
   <link rel="canonical" href="https://zenithstudioshq.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Zenith Studios">
   <meta property="og:title" content="Zenith Studios | Independent game studio">
-  <meta property="og:description" content="Zenith Studios is an independent game studio making Zenith Tycoon, a mobile idle tycoon game about cryptocurrency mining.">
+  <meta property="og:description" content="Zenith Studios is an independent game studio making two mobile games: Zenith Tycoon, an idle tycoon game, and Pawville, a game about caring for animals.">
   <meta property="og:url" content="https://zenithstudioshq.github.io/">
   <meta property="og:image" content="https://zenithstudioshq.github.io/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,6 +17,7 @@
   <link rel="icon" href="/assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
   <script src="/assets/js/site.js"></script>
 </head>
@@ -40,37 +41,65 @@
   <main id="main">
     <section class="hero">
       <div class="wrap">
-        <img class="hero-logo" src="/assets/img/logo.webp" width="320" height="320" alt="Zenith Studios logo">
         <h1><span>Building Games.</span> <span>Creating Worlds.</span></h1>
-        <p>Zenith Studios is an independent game studio. We are making Zenith Tycoon, an idle tycoon game for mobile.</p>
+        <p>Zenith Studios is an independent game studio. We are making two games for mobile: one about building a mining business, one about looking after animals.</p>
         <div class="hero-actions">
-          <a class="button" href="/games/">See the game</a>
+          <a class="button" href="/games/">See our games</a>
           <a class="more" href="/contact/">Contact the studio</a>
         </div>
       </div>
-      <svg class="worlds" viewBox="32 0 900 720" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Three locations from Zenith Tycoon: a bedroom, a data center and a sky tower">
-        <defs>
-          <clipPath id="w1"><path d="M261 250h210L250 720H40z"/></clipPath>
-          <clipPath id="w2"><path d="M561 110h210L484 720H274z"/></clipPath>
-          <clipPath id="w3"><path d="M846 0h210L718 720H508z"/></clipPath>
-        </defs>
-        <g><g clip-path="url(#w1)"><image href="/assets/img/bedroom.webp" x="-120" y="25" width="1400" height="1094"/></g></g>
-        <g><g clip-path="url(#w2)"><image href="/assets/img/data-center.webp" x="40" y="-60" width="900" height="874"/></g></g>
-        <g><g clip-path="url(#w3)"><image href="/assets/img/sky-tower.webp" x="250" y="-80" width="1000" height="1000"/></g></g>
-      </svg>
+      <div class="worlds">
+        <a class="world" href="/games/zenith-tycoon/"><img src="/assets/img/sky-tower.webp" width="1200" height="1200" alt=""><span>Zenith Tycoon</span></a>
+        <a class="world" href="/games/pawville/"><img src="/assets/img/pawville/dog-pen.webp" width="1080" height="1010" alt=""><span>Pawville</span></a>
+      </div>
     </section>
 
-    <section class="game" aria-labelledby="featured">
+    <section class="paw-hero" aria-labelledby="pawville">
+      <div class="wrap">
+        <div class="paw-text">
+          <h2 class="paw-name" id="pawville">Pawville</h2>
+          <p class="status">In Development</p>
+          <p class="lead">Care for one puppy. Grow a whole park.</p>
+          <p>Feed your first pet, stroke it, wash it and play with it. The coins you earn open the next home, and a new animal moves in.</p>
+          <a class="paw-button" href="/games/pawville/">More about Pawville</a>
+        </div>
+        <img class="panda" src="/assets/img/pawville/panda.webp" width="1000" height="1021" alt="A smiling red panda leaning over a ledge">
+      </div>
+    </section>
+    <div class="paw-ledge">
+      <div class="wrap faces" role="img" aria-label="The 18 animals of Pawville">
+        <img src="/assets/img/pawville/animals/shiba.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/scottish-fold.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/bunny.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/lamb.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/piglet.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/goat.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/duckling.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/hedgehog.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/otter.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/red-panda.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/fox.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/fawn.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/alpaca.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/capybara.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/raccoon.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/penguin.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/elephant.webp" width="192" height="192" loading="lazy" alt="">
+        <img src="/assets/img/pawville/animals/snow-leopard.webp" width="192" height="192" loading="lazy" alt="">
+      </div>
+    </div>
+
+    <section class="game" aria-labelledby="zenith-tycoon">
       <div class="wrap">
         <div class="game-text">
           <div class="game-head">
             <img src="/assets/img/zenith-tycoon-icon.webp" width="192" height="192" alt="">
-            <h2 id="featured">Zenith Tycoon</h2>
+            <h2 id="zenith-tycoon">Zenith Tycoon</h2>
           </div>
           <p class="status">In Development</p>
           <p class="lead">Start with a desk in a bedroom. Build a mining operation that fills a data center.</p>
           <p>A mobile idle tycoon game about cryptocurrency mining. Buy rigs, fit them with graphics cards, put the earnings into upgrades and move somewhere bigger.</p>
-          <a class="more" href="/games/">More about Zenith Tycoon</a>
+          <a class="more" href="/games/zenith-tycoon/">More about Zenith Tycoon</a>
         </div>
         <img src="/assets/img/data-center.webp" width="1300" height="1291" loading="lazy" alt="The data center in Zenith Tycoon, with two platforms full of mining rigs in front of a glass control room">
       </div>
@@ -82,6 +111,8 @@
       <a class="brand" href="/" aria-label="Zenith Studios, home"><img src="/assets/img/logo.webp" width="320" height="320" alt=""><span>Zenith <b>Studios</b></span></a>
       <p>© 2026 Zenith Studios. All rights reserved.</p>
       <ul>
+        <li><a href="/games/zenith-tycoon/">Zenith Tycoon</a></li>
+        <li><a href="/games/pawville/">Pawville</a></li>
         <li><a href="/privacy-policy/">Privacy Policy</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>

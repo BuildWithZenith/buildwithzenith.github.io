@@ -211,6 +211,7 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .zt-intro { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2.5rem clamp(2.5rem, 6vw, 6rem); align-items: start; }
 .zt-intro p { margin-top: 1.15rem; max-width: 40rem; color: var(--body); }
 .zt-intro .facts { margin-top: .5rem; }
+.zt-intro .button { margin-top: 1.9rem; }
 
 /* The five locations: each window is as much taller as the place is bigger */
 .zt .zt-places { padding-top: 0; }

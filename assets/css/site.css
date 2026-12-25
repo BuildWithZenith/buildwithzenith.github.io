@@ -162,7 +162,7 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .paw-button:focus-visible { outline-color: var(--bark); }
 
 .paw-ledge, .paw-start { position: relative; margin-top: -1px; background: var(--cream); }
-.paw-ledge { padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(2rem, 4vw, 3.25rem); }
+.paw-ledge { padding-top: clamp(1.5rem, 3vw, 2.5rem); }
 .faces { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: .6rem; }
 .faces img { width: 100%; }
 
@@ -170,13 +170,16 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .paw-intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.5rem clamp(2.5rem, 6vw, 6rem); margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .paw-intro p { font-size: 1.2rem; color: var(--body); max-width: 40rem; }
 .paw-intro .facts { max-width: 40rem; }
+.paw-intro .button { margin-top: 1.9rem; color: #fff; }
 .paw figure { margin: 0; }
 .paw figure img { width: 100%; border-radius: 1.75rem; }
 .paw figcaption { margin-top: .8rem; color: var(--muted); font-size: .94rem; }
 
 .paw .paw-care { padding-top: 0; }
 .phones { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); list-style: none; padding: 0; margin-top: clamp(2rem, 4vw, 3.5rem); }
-.phone { width: 100%; border-radius: 1.9rem; border: .45rem solid #fff; box-shadow: 0 1.1rem 2.4rem rgb(58 27 16 / .16); }
+.device { position: relative; display: block; padding: 2.9%; border-radius: 15.5% / 7.4%; background: #0b0b0e; box-shadow: inset 0 0 0 1px #4c4c54, 0 1.1rem 2.2rem rgb(30 12 6 / .22); }
+.device img { width: 100%; border-radius: 13% / 6%; }
+.device::before { content: ""; position: absolute; z-index: 1; top: 2.9%; left: 50%; width: 27%; height: 3.5%; border-radius: 99px; background: #000; transform: translateX(-50%); }
 .paw h3 { margin-top: 1.4rem; font-size: 1.6rem; }
 .phones p { margin-top: .3rem; color: var(--body); }
 .paw-care .phones { max-width: 66rem; margin-inline: auto; }
@@ -189,9 +192,30 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .roster li:hover img { transform: translateY(-.35rem) rotate(-4deg); }
 
 .paw-play { background: #56409f; color: #fff; --body: #e6def9; }
-.paw-play .phones { gap: clamp(1.25rem, 3vw, 2.75rem); }
-.paw-play .phone { border-color: rgb(255 255 255 / .92); box-shadow: none; }
-.paw-play h3 { font-size: 1.35rem; }
+.paw-play .phones { gap: clamp(1rem, 2.2vw, 2.1rem); }
+.paw-play h3 { font-size: 1.3rem; }
+
+/* The homes, the dressing up and the daily things */
+.homes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2rem); list-style: none; padding: 0; margin-top: clamp(3rem, 6vw, 5rem); }
+.homes img { width: 100%; border: .35rem solid #fff; border-radius: 1.75rem; }
+.paw .homes h3 { margin-top: 1rem; font-size: 1.4rem; }
+.paw .homes p { margin-top: .15rem; font-size: 1rem; }
+.paw .paw-dress { position: relative; overflow: hidden; padding: 0; background: #7fd0f7; }
+.paw-dressed { width: 100%; height: clamp(26rem, 52vw, 50rem); object-fit: cover; object-position: 50% 78%; }
+.paw-dress .wrap { position: absolute; inset: 0; display: flex; align-items: flex-end; padding-bottom: clamp(1.75rem, 5vw, 4.5rem); }
+.paw-dress-text { max-width: 30rem; padding: clamp(1.4rem, 2.4vw, 2.2rem); border-radius: 1.75rem; background: var(--cream); }
+.paw-dress-text p { margin-top: .8rem; font-size: 1.14rem; color: var(--body); }
+.paw-daily .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem clamp(2.5rem, 6vw, 6rem); align-items: center; }
+.paw-daily .wrap > div p { margin-top: 1.1rem; max-width: 30rem; font-size: 1.14rem; color: var(--body); }
+.paw-daily .phones { gap: clamp(1rem, 2.2vw, 2rem); margin-top: 0; }
+
+/* Screens on the home page: they stand up from the edge below */
+.peek { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2.25rem); height: clamp(15rem, 28vw, 25.5rem); max-width: 76rem; margin: clamp(2rem, 4vw, 3.5rem) auto 0; padding: 0; overflow: hidden; list-style: none; }
+.peek li:nth-child(odd):not(:nth-child(3)) { padding-top: clamp(2rem, 4.4vw, 4rem); }
+.peek li:nth-child(even) { padding-top: clamp(1rem, 2.2vw, 2rem); }
+.peek .device { box-shadow: inset 0 0 0 1px #4c4c54; }
+.zt-peek { background: linear-gradient(var(--ground), #1b0f3a); }
+.zt-peek .peek { margin-top: 0; padding-top: clamp(1rem, 2.5vw, 2.5rem); box-sizing: content-box; }
 
 /* Zenith Tycoon: lime and violet light on dark, slanted like the Z */
 .zt { --violet: #1b0f3a; }
@@ -229,7 +253,6 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .zt-screens { background: linear-gradient(var(--ground), var(--violet)); }
 .zt .zt-screens { padding-top: 0; }
 .zt .phones { gap: clamp(1.25rem, 3vw, 2.75rem); }
-.zt .phone { border: 1px solid #5f5a34; border-radius: 1.6rem; box-shadow: none; }
 .zt-outfits { background: var(--violet); --body: #d6cdea; }
 .zt .zt-outfits { padding-top: 0; }
 .zt-outfits p { margin-top: 1.1rem; max-width: 38rem; color: var(--body); font-size: 1.14rem; }
@@ -322,7 +345,8 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .world span { left: 1.5rem; bottom: 1rem; font-size: 1rem; }
   .faces { grid-template-columns: repeat(9, minmax(0, 1fr)); }
   .roster { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .paw-intro { grid-template-columns: minmax(0, 1fr); }
+  .paw-intro, .paw-daily .wrap { grid-template-columns: minmax(0, 1fr); }
+  .paw-play .phones { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 1.5rem; }
   .game .wrap, .contact, .policy { grid-template-columns: minmax(0, 1fr); }
   .contact > img { display: none; }
   .toc { position: static; max-height: none; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
@@ -355,12 +379,20 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .paw-hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .paw-text { padding-bottom: 0; }
   .panda { width: var(--p); justify-self: center; }
-  .paw figure img { aspect-ratio: 1; object-fit: cover; border-radius: 1.25rem; }
+  .paw figure img { border-radius: 1.25rem; }
   .phones { grid-auto-columns: min(66vw, 17rem); gap: 1.1rem; margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); }
   .paw .paw-care .phones { margin-inline: calc(-1 * var(--gutter)); }
   .phones li { scroll-snap-align: start; }
   .paw-care h2 { text-align: left; }
-  .phone { border-radius: 1.5rem; border-width: .35rem; box-shadow: 0 .5rem 1.2rem rgb(58 27 16 / .14); }
+  .device { box-shadow: inset 0 0 0 1px #4c4c54, 0 .5rem 1.2rem rgb(30 12 6 / .18); }
+  .paw-play .phones { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 1.25rem; padding-bottom: 0; overflow: visible; }
+  .homes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; }
+  .homes img { border-radius: 1.25rem; }
+  .paw .homes h3 { font-size: 1.2rem; }
+  .paw-dressed { height: auto; aspect-ratio: 1; object-position: 88% 80%; }
+  .paw-dress .wrap { position: static; padding-block: 2rem 2.5rem; background: var(--cream); }
+  .paw-dress-text { padding: 0; }
+  .peek { grid-template-columns: repeat(5, 10.5rem); height: 19rem; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); overflow: auto hidden; scrollbar-width: none; }
   .roster { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 1rem; }
 }
 
@@ -369,5 +401,11 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .toc ol { columns: 1; }
 }
 
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  @supports (animation-timeline: view()) {
+    .phones .device, .homes img { animation: stand 1s linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+  }
+}
+@keyframes stand { from { transform: translateY(2.5rem); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
